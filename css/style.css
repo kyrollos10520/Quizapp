@@ -1,0 +1,95 @@
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(135deg, #667eea, #764ba2);
+color: #fff;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+.quiz-container {
+background: rgba(255, 255, 255, 0.1);
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+max-width: 500px;
+width: 100%;
+backdrop-filter: blur(10px);
+}
+h2 {
+margin-bottom: 20px;
+font-size: 1.5em;
+text-align: center;
+}
+.options {
+margin-bottom: 20px;
+}
+.options button {
+display: block;
+margin: 10px 0;
+cursor: pointer;
+padding: 10px;
+border-radius: 8px;
+background: rgba(255, 255, 255, 0.2);
+transition: background 0.3s;
+}
+.options button:hover {
+background: rgba(255, 255, 255, 0.35);
+}
+.buttons {
+display: flex;
+justify-content: space-between;
+}
+button {
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+transition: transform 0.2s, background 0.3s;
+}
+#nextBtn {
+background: #34d399;
+color: #111;
+display: none;
+}
+#nextBtn:hover {
+background: #059669;
+color: #fff;
+transform: translateY(-2px);
+}
+#prevBtn {
+background: #fbbf24;
+color: #111;
+display: none;
+}
+#prevBtn:hover {
+background: #d97706;
+color: #fff;
+transform: translateY(-2px);
+}
+#Again {
+background: rgb(3, 163, 3);
+color: #111;
+display: none;
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+transition: transform 0.2s, background 0.3s;
+margin: auto;
+}
+#Again:hover {
+background: green;
+color: #fff;
+transform: translateY(-2px);
+}
+.score {
+font-size: 1.4em;
+font-weight: bold;
+margin-top: 20px;
+}
